@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="knime">
+<title>knime</title>
+<defs>
+  <radialGradient id="bknime" cx=".5" cy=".68" r=".62">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".38" stop-color="#EDF2F4"/>
+    <stop offset=".72" stop-color="#F7A3AD"/><stop offset=".9" stop-color="#EF233C"/><stop offset="1" stop-color="#D90429"/>
+  </radialGradient>
+  <linearGradient id="rknime" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".55" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="kknime" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".5" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".6"/>
+  </linearGradient>
+  <filter id="gknime" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.5"/></filter>
+  <filter id="sknime" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="2.5"/></filter>
+  <filter id="wknime" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <clipPath id="cknime"><circle cx="48" cy="45" r="37"/></clipPath>
+</defs>
+<circle cx="48" cy="45" r="40" fill="#EF233C" opacity=".45" filter="url(#gknime)"/>
+<ellipse cx="48" cy="88" rx="26" ry="4.5" fill="#2B2D42" opacity=".45" filter="url(#sknime)"/>
+<circle cx="48" cy="45" r="37" fill="url(#bknime)"/>
+<circle cx="48" cy="45" r="35.5" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+<ellipse cx="48" cy="70" rx="24" ry="12" fill="#EF233C" opacity=".35" filter="url(#wknime)" clip-path="url(#cknime)"/>
+
+<ellipse cx="48" cy="25" rx="26" ry="16" fill="url(#rknime)" opacity=".85"/>
+<circle cx="48" cy="45" r="37" fill="none" stroke="url(#kknime)" stroke-width="1.2"/>
+<circle cx="48" cy="45" r="37.6" fill="none" stroke="#D90429" stroke-opacity=".55" stroke-width=".8"/>
+</svg>

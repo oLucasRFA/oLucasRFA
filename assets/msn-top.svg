@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" aria-hidden="true"><defs>
+  <filter id="papertms111" x="-6%" y="-20%" width="112%" height="150%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values=".33 .33 .33 0 0 .33 .33 .33 0 0 .33 .33 .33 0 0 0 0 0 0 1" result="g"/>
+    <feComponentTransfer in="g" result="s"><feFuncR type="linear" slope=".14" intercept=".86"/><feFuncG type="linear" slope=".14" intercept=".86"/><feFuncB type="linear" slope=".14" intercept=".86"/></feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="s" mode="multiply" result="t"/><feComposite in="t" in2="SourceAlpha" operator="in" result="p"/>
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset in="b" dx="1" dy="3" result="o"/>
+    <feFlood flood-color="#2B2D42" flood-opacity=".45"/><feComposite in2="o" operator="in" result="sh"/>
+    <feMerge><feMergeNode in="sh"/><feMergeNode in="p"/></feMerge>
+  </filter>
+  <filter id="shadowtms111" x="-5%" y="-10%" width="110%" height="130%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="4" result="o"/>
+    <feFlood flood-color="#000" flood-opacity=".35"/><feComposite in2="o" operator="in" result="sh"/>
+    <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="glasstms111" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9AA5B8"/><stop offset=".48" stop-color="#8D99AE"/><stop offset=".52" stop-color="#5E6680"/><stop offset="1" stop-color="#2B2D42"/>
+  </linearGradient>
+  <linearGradient id="bodytms111" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2D42"/><stop offset="1" stop-color="#1E1F2E"/></linearGradient>
+  <linearGradient id="redtms111" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#F7606F"/><stop offset=".5" stop-color="#EF233C"/><stop offset=".51" stop-color="#D90429"/><stop offset="1" stop-color="#B00322"/>
+  </linearGradient>
+  <linearGradient id="btntms111" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#C9D1DC"/><stop offset=".5" stop-color="#8D99AE"/><stop offset=".51" stop-color="#6F7A90"/><stop offset="1" stop-color="#4A5068"/>
+  </linearGradient>
+  <linearGradient id="shinetms111" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="bubbletms111" cx=".35" cy=".3" r=".7">
+    <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="#EDF2F4" stop-opacity=".35"/>
+    <stop offset=".85" stop-color="#8D99AE" stop-opacity=".25"/><stop offset="1" stop-color="#EDF2F4" stop-opacity=".8"/>
+  </radialGradient>
+  <pattern id="dotstms111" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2B2D42" opacity=".18"/></pattern>
+  <pattern id="linestms111" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 23.5H24" stroke="#8D99AE" opacity=".35"/></pattern>
+</defs><path d="M6.0,6.3 L12.7,7.1 L21.7,3.3 L31.6,1.7 L38.1,3.5 L45.0,5.2 L53.3,3.2 L60.5,2.0 L71.3,6.8 L79.1,6.1 L86.6,5.8 L93.5,4.5 L101.7,6.6 L112.8,1.3 L118.6,3.7 L125.3,2.2 L138.0,7.1 L143.1,0.7 L153.1,7.1 L165.2,5.4 L176.1,3.9 L185.0,6.5 L190.9,5.3 L201.7,1.6 L212.8,1.7 L225.6,5.8 L234.2,4.6 L247.0,3.1 L253.6,5.3 L265.9,1.6 L277.0,3.2 L287.5,3.8 L300.1,4.5 L312.8,7.2 L318.8,7.1 L329.9,1.5 L339.5,2.4 L344.9,0.9 L352.8,6.6 L358.4,4.6 L370.4,3.0 L381.1,4.7 L392.2,3.9 L405.1,3.3 L411.8,1.4 L418.8,1.3 L431.4,1.4 L443.1,5.9 L451.8,0.9 L458.5,7.1 L466.8,6.0 L472.8,0.8 L480.7,3.0 L487.3,5.0 L496.9,4.4 L504.4,3.4 L511.6,4.4 L519.7,5.1 L532.4,2.8 L542.1,1.2 L553.8,4.2 L563.5,4.4 L569.4,6.6 L574.5,1.9 L583.4,7.0 L594.0,6.8 L601.7,4.4 L611.5,2.1 L617.3,2.9 L623.0,0.6 L629.4,6.5 L639.3,5.7 L648.9,3.9 L661.0,2.9 L668.1,2.5 L673.7,0.6 L680.9,4.9 L687.4,3.8 L694.7,5.8 L701.6,3.7 L712.6,5.5 L724.8,0.6 L733.5,1.8 L745.7,2.2 L757.1,4.1 L768.2,6.1 L780.1,6.7 L788.4,5.2 L800.7,6.1 L809.3,6.3 L820.5,3.6 L829.0,3.6 L841.5,2.1 L854.2,1.5 L861.2,5.7 L871.9,2.6 L879.3,4.5 L890.4,3.2 L893.5,4.0 L896.8,15.6 L892.3,25.7 L893.4,34.1 L892.7,44.1 L894.2,53.9 L897.3,63.3 L892.3,71.6 L890.6,76.6 L896.7,87.2 L894.0,88.0 L4.0,88.0 L5.6,82.7 L3.0,77.2 L3.6,67.1 L8.4,58.3 L5.2,49.4 L8.9,40.3 L7.5,33.8 L6.8,27.0 L2.8,21.7 L7.5,15.0 L7.6,8.1 Z" fill="#8D99AE" filter="url(#papertms111)"/><path d="M6.0,6.3 L12.7,7.1 L21.7,3.3 L31.6,1.7 L38.1,3.5 L45.0,5.2 L53.3,3.2 L60.5,2.0 L71.3,6.8 L79.1,6.1 L86.6,5.8 L93.5,4.5 L101.7,6.6 L112.8,1.3 L118.6,3.7 L125.3,2.2 L138.0,7.1 L143.1,0.7 L153.1,7.1 L165.2,5.4 L176.1,3.9 L185.0,6.5 L190.9,5.3 L201.7,1.6 L212.8,1.7 L225.6,5.8 L234.2,4.6 L247.0,3.1 L253.6,5.3 L265.9,1.6 L277.0,3.2 L287.5,3.8 L300.1,4.5 L312.8,7.2 L318.8,7.1 L329.9,1.5 L339.5,2.4 L344.9,0.9 L352.8,6.6 L358.4,4.6 L370.4,3.0 L381.1,4.7 L392.2,3.9 L405.1,3.3 L411.8,1.4 L418.8,1.3 L431.4,1.4 L443.1,5.9 L451.8,0.9 L458.5,7.1 L466.8,6.0 L472.8,0.8 L480.7,3.0 L487.3,5.0 L496.9,4.4 L504.4,3.4 L511.6,4.4 L519.7,5.1 L532.4,2.8 L542.1,1.2 L553.8,4.2 L563.5,4.4 L569.4,6.6 L574.5,1.9 L583.4,7.0 L594.0,6.8 L601.7,4.4 L611.5,2.1 L617.3,2.9 L623.0,0.6 L629.4,6.5 L639.3,5.7 L648.9,3.9 L661.0,2.9 L668.1,2.5 L673.7,0.6 L680.9,4.9 L687.4,3.8 L694.7,5.8 L701.6,3.7 L712.6,5.5 L724.8,0.6 L733.5,1.8 L745.7,2.2 L757.1,4.1 L768.2,6.1 L780.1,6.7 L788.4,5.2 L800.7,6.1 L809.3,6.3 L820.5,3.6 L829.0,3.6 L841.5,2.1 L854.2,1.5 L861.2,5.7 L871.9,2.6 L879.3,4.5 L890.4,3.2 L893.5,4.0 L896.8,15.6 L892.3,25.7 L893.4,34.1 L892.7,44.1 L894.2,53.9 L897.3,63.3 L892.3,71.6 L890.6,76.6 L896.7,87.2 L894.0,88.0 L4.0,88.0 L5.6,82.7 L3.0,77.2 L3.6,67.1 L8.4,58.3 L5.2,49.4 L8.9,40.3 L7.5,33.8 L6.8,27.0 L2.8,21.7 L7.5,15.0 L7.6,8.1 Z" fill="url(#dotstms111)"/><clipPath id="tbtms111"><rect x="20" y="14" width="860" height="32" rx="10"/></clipPath>
+<rect x="20" y="14" width="860" height="42" rx="10" fill="url(#glasstms111)" clip-path="url(#tbtms111)"/>
+<rect x="22" y="16" width="856" height="14.0" rx="8" fill="#fff" opacity=".18"/>
+<rect x="-140" y="14" width="160" height="32" fill="url(#shinetms111)" clip-path="url(#tbtms111)">
+  <animate attributeName="x" values="-140;880;880" keyTimes="0;.35;1" dur="7s" repeatCount="indefinite"/></rect>
+<circle cx="40" cy="30.0" r="8" fill="url(#redtms111)" stroke="#EDF2F4" stroke-width="1.5"/>
+<circle cx="37" cy="27.0" r="2.5" fill="#fff" opacity=".7"/>
+<rect x="774" y="20" width="27" height="20" rx="4" fill="url(#btntms111)" stroke="#2B2D42" stroke-opacity=".6"/>
+<rect x="783" y="33" width="9" height="3" fill="#EDF2F4"/>
+<rect x="801" y="20" width="27" height="20" rx="4" fill="url(#btntms111)" stroke="#2B2D42" stroke-opacity=".6"/>
+<rect x="809" y="25" width="11" height="9" fill="none" stroke="#EDF2F4" stroke-width="2"/>
+<rect x="828" y="20" width="44" height="20" rx="4" fill="url(#redtms111)" stroke="#7A0015" stroke-opacity=".7"/>
+<path d="M845,25 l10,10 M855,25 l-10,10" stroke="#EDF2F4" stroke-width="2.4" stroke-linecap="round"/><rect x="20" y="46" width="860" height="38" fill="#2B2D42"/><circle cx="44" cy="65" r="11" fill="url(#btntms111)" stroke="#EDF2F4" stroke-opacity=".6"/><circle cx="44" cy="65" r="5" fill="#EF233C"/><circle cx="78" cy="65" r="11" fill="url(#btntms111)" stroke="#EDF2F4" stroke-opacity=".6"/><circle cx="78" cy="65" r="5" fill="#8D99AE"/><circle cx="112" cy="65" r="11" fill="url(#btntms111)" stroke="#EDF2F4" stroke-opacity=".6"/><circle cx="112" cy="65" r="5" fill="#EDF2F4"/><circle cx="146" cy="65" r="11" fill="url(#btntms111)" stroke="#EDF2F4" stroke-opacity=".6"/><circle cx="146" cy="65" r="5" fill="#8D99AE"/><circle cx="850" cy="65" r="6" fill="#EF233C"><animate attributeName="opacity" values="1;.35;1" dur="1.6s" repeatCount="indefinite"/></circle><g transform="translate(860,12) rotate(28)"><path d="M-35.0,-10.0 L36.6,-10.0 L36.1,-0.2 L35.7,4.9 L35.0,10.0 L-35.1,10.0 L-36.3,1.1 L-34.6,-7.1 Z" fill="#EF233C" opacity="0.8"/><path d="M-32.0,-6.0 H32.0" stroke="#fff" stroke-opacity=".35" stroke-width="2"/></g></svg>
