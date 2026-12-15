@@ -1,58 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" role="img" aria-label="Ferramentas e Aplicativos que constantemente uso"><title>Ferramentas e Aplicativos que constantemente uso</title><defs>
-  <!-- papel: textura de ruído + sombra -->
-  <filter id="paperstoo" x="-6%" y="-10%" width="112%" height="130%">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" role="img" aria-label="Ferramentas e Aplicativos que constantemente uso — C:\Lucas\Ferramentas"><title>Ferramentas e Aplicativos que constantemente uso — C:\Lucas\Ferramentas</title><defs>
+  <filter id="paperttools" x="-6%" y="-20%" width="112%" height="150%">
     <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="7" result="n"/>
     <feColorMatrix in="n" type="matrix" values=".33 .33 .33 0 0 .33 .33 .33 0 0 .33 .33 .33 0 0 0 0 0 0 1" result="g"/>
     <feComponentTransfer in="g" result="s"><feFuncR type="linear" slope=".14" intercept=".86"/><feFuncG type="linear" slope=".14" intercept=".86"/><feFuncB type="linear" slope=".14" intercept=".86"/></feComponentTransfer>
-    <feBlend in="SourceGraphic" in2="s" mode="multiply" result="t"/>
-    <feComposite in="t" in2="SourceAlpha" operator="in" result="p"/>
+    <feBlend in="SourceGraphic" in2="s" mode="multiply" result="t"/><feComposite in="t" in2="SourceAlpha" operator="in" result="p"/>
     <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset in="b" dx="1" dy="3" result="o"/>
     <feFlood flood-color="#2B2D42" flood-opacity=".45"/><feComposite in2="o" operator="in" result="sh"/>
     <feMerge><feMergeNode in="sh"/><feMergeNode in="p"/></feMerge>
   </filter>
-  <filter id="shadowstoo" x="-5%" y="-10%" width="110%" height="130%">
+  <filter id="shadowttools" x="-5%" y="-10%" width="110%" height="130%">
     <feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="4" result="o"/>
     <feFlood flood-color="#000" flood-opacity=".35"/><feComposite in2="o" operator="in" result="sh"/>
     <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
-  <!-- vidro Aero da barra de título -->
-  <linearGradient id="glassstoo" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#9AA5B8"/><stop offset=".48" stop-color="#8D99AE"/>
-    <stop offset=".52" stop-color="#5E6680"/><stop offset="1" stop-color="#2B2D42"/>
-  </linearGradient>
-  <linearGradient id="bodystoo" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#2B2D42"/><stop offset="1" stop-color="#1E1F2E"/>
-  </linearGradient>
-  <linearGradient id="redstoo" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#F7606F"/><stop offset=".5" stop-color="#EF233C"/><stop offset=".51" stop-color="#D90429"/><stop offset="1" stop-color="#B00322"/>
-  </linearGradient>
-  <linearGradient id="btnstoo" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#C9D1DC"/><stop offset=".5" stop-color="#8D99AE"/><stop offset=".51" stop-color="#6F7A90"/><stop offset="1" stop-color="#4A5068"/>
-  </linearGradient>
-  <linearGradient id="shinestoo" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
-  </linearGradient>
-  <radialGradient id="bubblestoo" cx=".35" cy=".3" r=".7">
-    <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="#EDF2F4" stop-opacity=".35"/>
-    <stop offset=".85" stop-color="#8D99AE" stop-opacity=".25"/><stop offset="1" stop-color="#EDF2F4" stop-opacity=".8"/>
-  </radialGradient>
-  <pattern id="dotsstoo" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2B2D42" opacity=".18"/></pattern>
-  <pattern id="linesstoo" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 23.5H24" stroke="#8D99AE" stroke-width="1" opacity=".35"/></pattern>
-</defs><path d="M6.0,2.7 L17.2,1.1 L24.5,3.2 L36.6,2.9 L46.4,1.2 L52.7,5.4 L62.2,5.5 L70.7,3.9 L77.3,2.1 L82.7,1.7 L91.3,4.6 L102.2,5.0 L113.7,5.7 L118.8,6.7 L127.8,3.5 L133.5,1.6 L139.0,1.1 L150.3,3.1 L161.5,7.4 L171.5,1.9 L177.8,7.3 L186.7,2.9 L199.4,1.7 L211.4,0.6 L219.9,2.9 L232.7,3.7 L242.2,6.2 L252.3,6.3 L263.8,1.0 L269.9,3.3 L278.0,6.2 L284.2,7.4 L295.7,5.1 L302.7,6.0 L313.4,6.5 L320.8,6.0 L327.4,3.7 L333.5,2.3 L346.1,7.5 L352.4,5.0 L357.4,3.0 L365.9,2.1 L371.3,5.2 L383.5,1.9 L391.4,5.7 L402.2,5.4 L409.7,7.1 L421.1,6.1 L431.1,1.7 L443.6,4.6 L452.6,5.3 L463.8,1.6 L470.3,3.0 L476.3,5.4 L482.5,4.8 L492.5,5.7 L503.8,4.2 L510.3,6.8 L520.3,4.0 L532.2,6.2 L542.0,3.2 L548.6,0.9 L554.0,0.7 L564.4,1.4 L575.0,2.4 L581.5,7.2 L589.5,1.2 L599.7,5.1 L612.2,6.1 L620.3,4.6 L626.7,2.9 L635.5,2.2 L647.1,6.0 L655.2,6.2 L663.5,1.8 L670.5,1.3 L681.2,2.7 L686.7,1.0 L695.5,6.6 L702.4,6.2 L713.7,1.1 L721.1,6.9 L732.1,5.0 L737.3,2.2 L748.0,1.5 L754.7,1.0 L763.8,1.9 L775.3,1.1 L785.9,7.0 L792.9,3.2 L804.1,1.9 L813.2,1.6 L821.3,4.0 L826.6,6.7 L835.0,1.1 L840.8,2.3 L846.3,5.4 L853.0,4.1 L862.0,2.3 L872.1,3.0 L882.6,4.4 L892.8,7.2 L896.2,4.0 L895.9,15.5 L892.9,23.9 L892.7,36.9 L892.6,45.5 L894.4,51.0 L891.7,58.3 L892.5,70.5 L897.4,79.5 L894.0,88.0 L8.9,88.0 L4.9,77.4 L8.1,69.4 L8.2,61.1 L7.2,53.9 L5.7,41.5 L4.7,36.3 L7.4,29.7 L5.3,21.8 L8.1,13.9 L2.6,4.9 Z" fill="#8D99AE" filter="url(#paperstoo)"/><g>
-  <clipPath id="tbstoo2014"><rect x="20" y="14" width="860" height="32" rx="10"/></clipPath>
-  <rect x="20" y="14" width="860" height="42" rx="10" fill="url(#glassstoo)" clip-path="url(#tbstoo2014)"/>
-  <rect x="22" y="16" width="856" height="14.0" rx="8" fill="#fff" opacity=".18"/>
-  <rect x="-140" y="14" width="160" height="32" fill="url(#shinestoo)" clip-path="url(#tbstoo2014)" opacity=".8">
-    <animate attributeName="x" values="-140;880;880" keyTimes="0;.35;1" dur="7s" repeatCount="indefinite"/>
-  </rect>
-  <circle cx="40" cy="30.0" r="8" fill="url(#redstoo)" stroke="#EDF2F4" stroke-width="1.5"/><circle cx="37" cy="27.0" r="2.5" fill="#fff" opacity=".7"/>
-  <text x="56" y="35.0" font-family="'Segoe UI', 'Segoe UI Variable', Tahoma, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#EDF2F4" stroke="#2B2D42" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Ferramentas e Aplicativos que constantemente uso</text>
-  <g>
-  <rect x="774" y="20" width="27" height="20" rx="4" fill="url(#btnstoo)" stroke="#2B2D42" stroke-opacity=".6"/>
-  <rect x="783" y="33" width="9" height="3" fill="#EDF2F4"/>
-  <rect x="801" y="20" width="27" height="20" rx="4" fill="url(#btnstoo)" stroke="#2B2D42" stroke-opacity=".6"/>
-  <rect x="809" y="25" width="11" height="9" fill="none" stroke="#EDF2F4" stroke-width="2"/>
-  <rect x="828" y="20" width="44" height="20" rx="4" fill="url(#redstoo)" stroke="#7A0015" stroke-opacity=".7"/>
-  <path d="M845,25 l10,10 M855,25 l-10,10" stroke="#EDF2F4" stroke-width="2.4" stroke-linecap="round"/>
-</g>
-</g><rect x="20" y="46" width="860" height="38" fill="#2B2D42"/><circle cx="40" cy="65" r="10" fill="url(#btnstoo)" stroke="#EDF2F4" stroke-opacity=".6"/><path d="M43,60 l-5,5 l5,5" fill="none" stroke="#EDF2F4" stroke-width="2"/><circle cx="64" cy="65" r="10" fill="url(#btnstoo)" stroke="#EDF2F4" stroke-opacity=".6"/><path d="M61,60 l5,5 l-5,5" fill="none" stroke="#EDF2F4" stroke-width="2"/><rect x="84" y="53" width="620" height="24" rx="4" fill="#EDF2F4" stroke="#8D99AE"/><text x="96" y="70" font-family="'Segoe UI', 'Segoe UI Variable', Tahoma, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B2D42">C:\Lucas\Ferramentas</text><rect x="714" y="53" width="156" height="24" rx="4" fill="#EDF2F4" opacity=".9" stroke="#8D99AE"/><text x="726" y="70" font-family="'Segoe UI', 'Segoe UI Variable', Tahoma, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-style="italic" fill="#8D99AE">Pesquisar…</text><circle cx="853" cy="64" r="5" fill="none" stroke="#2B2D42" stroke-width="1.6"/><path d="M857,68 l4,4" stroke="#2B2D42" stroke-width="1.8"/><g transform="translate(860,12) rotate(28)"><path d="M-35.0,-10.0 L35.4,-10.0 L34.7,-0.8 L35.0,10.0 L-35.4,10.0 L-34.3,3.9 L-32.5,-1.5 Z" fill="#EF233C" opacity="0.8"/><path d="M-32.0,-6.0 H32.0" stroke="#fff" stroke-opacity=".35" stroke-width="2"/></g></svg>
+  <linearGradient id="glassttools" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9AA5B8"/><stop offset=".48" stop-color="#8D99AE"/><stop offset=".52" stop-color="#5E6680"/><stop offset="1" stop-color="#2B2D42"/></linearGradient>
+  <linearGradient id="bodyttools" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2D42"/><stop offset="1" stop-color="#1E1F2E"/></linearGradient>
+  <linearGradient id="redttools" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7606F"/><stop offset=".5" stop-color="#EF233C"/><stop offset=".51" stop-color="#D90429"/><stop offset="1" stop-color="#B00322"/></linearGradient>
+  <linearGradient id="btnttools" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9D1DC"/><stop offset=".5" stop-color="#8D99AE"/><stop offset=".51" stop-color="#6F7A90"/><stop offset="1" stop-color="#4A5068"/></linearGradient>
+  <linearGradient id="shinettools" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="bubblettools" cx=".35" cy=".3" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="#EDF2F4" stop-opacity=".35"/><stop offset=".85" stop-color="#8D99AE" stop-opacity=".25"/><stop offset="1" stop-color="#EDF2F4" stop-opacity=".8"/></radialGradient>
+  <pattern id="dotsttools" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2B2D42" opacity=".18"/></pattern>
+  <pattern id="linesttools" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 23.5H24" stroke="#8D99AE" opacity=".35"/></pattern>
+</defs><path d="M6.0,5.4 L17.8,7.2 L27.8,1.9 L40.6,6.9 L50.2,3.7 L59.8,3.7 L71.2,5.6 L81.6,4.6 L91.1,1.4 L98.5,1.7 L110.4,1.8 L118.8,2.9 L127.3,2.5 L138.2,1.7 L149.0,7.5 L159.3,2.0 L165.2,5.9 L174.2,4.1 L182.3,5.2 L193.4,3.9 L199.9,5.8 L212.7,7.3 L219.5,1.3 L232.3,6.3 L242.3,4.4 L249.7,5.0 L258.5,5.5 L265.2,6.1 L274.4,5.8 L279.7,5.8 L290.2,1.0 L298.7,4.6 L306.1,1.3 L315.5,4.7 L325.4,4.8 L331.3,7.2 L340.2,5.1 L347.9,3.6 L353.2,2.6 L363.9,4.4 L369.6,5.6 L378.9,5.2 L387.5,0.7 L399.8,7.2 L411.9,5.7 L419.9,2.0 L429.6,4.0 L436.6,5.0 L447.5,2.0 L453.1,7.4 L464.3,1.0 L469.4,3.6 L481.3,5.5 L487.8,3.1 L494.6,4.1 L505.0,1.0 L515.2,6.2 L524.5,4.9 L531.5,3.0 L542.1,7.1 L549.9,1.8 L556.1,7.4 L563.1,6.0 L575.6,6.4 L587.7,3.6 L594.8,6.3 L607.6,3.8 L619.9,0.9 L632.2,1.0 L639.0,3.4 L646.6,6.5 L654.9,6.1 L663.5,3.4 L671.4,2.9 L679.5,3.4 L686.0,1.5 L698.7,2.3 L711.3,1.4 L718.8,2.0 L728.7,5.1 L736.0,7.3 L746.0,5.1 L752.6,2.1 L762.4,6.9 L770.2,2.4 L782.0,6.7 L793.5,6.0 L800.4,4.7 L809.9,5.6 L819.7,2.7 L829.1,3.7 L835.4,1.9 L846.2,5.5 L856.1,5.2 L866.7,5.2 L873.6,3.8 L885.4,1.2 L894.2,4.0 L892.1,16.1 L892.3,25.1 L890.9,31.2 L893.7,38.0 L893.9,44.8 L894.2,50.2 L896.7,55.6 L893.8,62.0 L892.5,74.4 L894.0,82.3 L891.5,87.7 L894.0,88.0 L8.7,88.0 L7.2,77.2 L9.1,65.8 L3.2,59.0 L5.2,47.3 L2.5,42.1 L5.8,33.7 L4.2,25.1 L5.5,16.0 L2.7,4.5 Z" fill="#8D99AE" filter="url(#paperttools)"/><path d="M6.0,5.4 L17.8,7.2 L27.8,1.9 L40.6,6.9 L50.2,3.7 L59.8,3.7 L71.2,5.6 L81.6,4.6 L91.1,1.4 L98.5,1.7 L110.4,1.8 L118.8,2.9 L127.3,2.5 L138.2,1.7 L149.0,7.5 L159.3,2.0 L165.2,5.9 L174.2,4.1 L182.3,5.2 L193.4,3.9 L199.9,5.8 L212.7,7.3 L219.5,1.3 L232.3,6.3 L242.3,4.4 L249.7,5.0 L258.5,5.5 L265.2,6.1 L274.4,5.8 L279.7,5.8 L290.2,1.0 L298.7,4.6 L306.1,1.3 L315.5,4.7 L325.4,4.8 L331.3,7.2 L340.2,5.1 L347.9,3.6 L353.2,2.6 L363.9,4.4 L369.6,5.6 L378.9,5.2 L387.5,0.7 L399.8,7.2 L411.9,5.7 L419.9,2.0 L429.6,4.0 L436.6,5.0 L447.5,2.0 L453.1,7.4 L464.3,1.0 L469.4,3.6 L481.3,5.5 L487.8,3.1 L494.6,4.1 L505.0,1.0 L515.2,6.2 L524.5,4.9 L531.5,3.0 L542.1,7.1 L549.9,1.8 L556.1,7.4 L563.1,6.0 L575.6,6.4 L587.7,3.6 L594.8,6.3 L607.6,3.8 L619.9,0.9 L632.2,1.0 L639.0,3.4 L646.6,6.5 L654.9,6.1 L663.5,3.4 L671.4,2.9 L679.5,3.4 L686.0,1.5 L698.7,2.3 L711.3,1.4 L718.8,2.0 L728.7,5.1 L736.0,7.3 L746.0,5.1 L752.6,2.1 L762.4,6.9 L770.2,2.4 L782.0,6.7 L793.5,6.0 L800.4,4.7 L809.9,5.6 L819.7,2.7 L829.1,3.7 L835.4,1.9 L846.2,5.5 L856.1,5.2 L866.7,5.2 L873.6,3.8 L885.4,1.2 L894.2,4.0 L892.1,16.1 L892.3,25.1 L890.9,31.2 L893.7,38.0 L893.9,44.8 L894.2,50.2 L896.7,55.6 L893.8,62.0 L892.5,74.4 L894.0,82.3 L891.5,87.7 L894.0,88.0 L8.7,88.0 L7.2,77.2 L9.1,65.8 L3.2,59.0 L5.2,47.3 L2.5,42.1 L5.8,33.7 L4.2,25.1 L5.5,16.0 L2.7,4.5 Z" fill="url(#dotsttools)"/><clipPath id="tbttools"><rect x="20" y="14" width="860" height="32" rx="10"/></clipPath>
+<rect x="20" y="14" width="860" height="42" rx="10" fill="url(#glassttools)" clip-path="url(#tbttools)"/>
+<rect x="22" y="16" width="856" height="14.0" rx="8" fill="#fff" opacity=".18"/>
+<rect x="-140" y="14" width="160" height="32" fill="url(#shinettools)" clip-path="url(#tbttools)">
+  <animate attributeName="x" values="-140;880;880" keyTimes="0;.35;1" dur="7s" repeatCount="indefinite"/></rect>
+<circle cx="40" cy="30.0" r="8" fill="url(#redttools)" stroke="#EDF2F4" stroke-width="1.5"/>
+<circle cx="37" cy="27.0" r="2.5" fill="#fff" opacity=".7"/>
+<text x="56" y="35.0" text-anchor="start" font-family="'Segoe UI', 'Segoe UI Variable', Tahoma, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#EDF2F4" stroke="#2B2D42" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Ferramentas e Aplicativos que constantemente uso</text>
+<rect x="774" y="20" width="27" height="20" rx="4" fill="url(#btnttools)" stroke="#2B2D42" stroke-opacity=".6"/>
+<rect x="783" y="33" width="9" height="3" fill="#EDF2F4"/>
+<rect x="801" y="20" width="27" height="20" rx="4" fill="url(#btnttools)" stroke="#2B2D42" stroke-opacity=".6"/>
+<rect x="809" y="25" width="11" height="9" fill="none" stroke="#EDF2F4" stroke-width="2"/>
+<rect x="828" y="20" width="44" height="20" rx="4" fill="url(#redttools)" stroke="#7A0015" stroke-opacity=".7"/>
+<path d="M845,25 l10,10 M855,25 l-10,10" stroke="#EDF2F4" stroke-width="2.4" stroke-linecap="round"/><rect x="20" y="46" width="860" height="38" fill="#2B2D42"/><circle cx="40" cy="65" r="10" fill="url(#btnttools)" stroke="#EDF2F4" stroke-opacity=".6"/><path d="M43,60 l-5,5 l5,5" fill="none" stroke="#EDF2F4" stroke-width="2"/><circle cx="64" cy="65" r="10" fill="url(#btnttools)" stroke="#EDF2F4" stroke-opacity=".6"/><path d="M61,60 l5,5 l-5,5" fill="none" stroke="#EDF2F4" stroke-width="2"/><rect x="84" y="53" width="620" height="24" rx="4" fill="#EDF2F4" stroke="#8D99AE"/><path d="M94,59 h8 l2,3 h10 v9 h-20z" fill="#EF233C"/><text x="122" y="70" text-anchor="start" font-family="'Segoe UI', 'Segoe UI Variable', Tahoma, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#2B2D42">C:\Lucas\Ferramentas</text><rect x="714" y="53" width="156" height="24" rx="4" fill="#EDF2F4" stroke="#8D99AE"/><text x="726" y="70" text-anchor="start" font-family="'Segoe UI', 'Segoe UI Variable', Tahoma, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#8D99AE" font-style="italic">Pesquisar…</text><circle cx="853" cy="64" r="5" fill="none" stroke="#2B2D42" stroke-width="1.6"/><path d="M857,68 l4,4" stroke="#2B2D42" stroke-width="1.8"/><g transform="translate(860,12) rotate(28)"><path d="M-35.0,-10.0 L34.9,-10.0 L33.7,2.1 L33.6,10.0 L35.0,10.0 L-32.9,10.0 L-34.7,3.9 L-32.9,-4.1 L-36.8,-9.8 Z" fill="#EF233C" opacity="0.8"/><path d="M-32.0,-6.0 H32.0" stroke="#fff" stroke-opacity=".35" stroke-width="2"/></g></svg>
