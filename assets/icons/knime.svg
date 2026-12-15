@@ -21,7 +21,7 @@
 <circle cx="48" cy="45" r="37" fill="url(#bknime)"/>
 <circle cx="48" cy="45" r="35.5" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
 <ellipse cx="48" cy="70" rx="24" ry="12" fill="#EF233C" opacity=".35" filter="url(#wknime)" clip-path="url(#cknime)"/>
-
+<image href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjRkRENTAwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+S05JTUU8L3RpdGxlPjxwYXRoIGQ9Im0xMC40NDUgMjEuMzkzIDExLjU0LS43NzUuNDUxLjc3NXpNNy41NiAxMS4xMTNsLTUuMDkyIDEwLjI4aC0uOTA0Wm0xMC40MjcgMi42NTItNi40My05LjUwNS40NTItLjc3NXptMi41NyA1LjIxNi42MjcuODk2LTEwLjY1Mi43MDd6TTQuNjU1IDIwLjk3NmwtMS4xNDMuMDkgNC43MDktOS40ODhabTYuMTczLTE0LjY2Ny40NzYtLjk5OCA1Ljk4NCA4Ljc4MnptOC4yNzIgMTEuMDU1Ljg0NyAxLjAxNS04LjY4NSAxLjQxM3pNNi43NiAyMC41MzJsLTEuMzIuMjI0IDMuMTEtOC4xNjJabTMuNDA2LTEyLjE4OS40NzItMS4yMDcgNS41NTggNi43MzJabTcuNDAzIDcuNTQgMS4xMyAxLjAxNi02LjM3OCAxLjk4em0tOC43NTkgNC4wOC0xLjQ2LjQ0OCAxLjQ2LTYuNDR6bS44LTkuNTM5LjM2My0xLjQ4IDQuODY4IDQuNDc3em0tLjM0OCA5LjQwMnYtNy44NTFsLjI0NC0xLjA4NSA2Ljg2NCAzLjkyNi44MzQuNzU4TDEwLjM0IDE5LjV6TTEyLjAxIDEuNjk0IDAgMjIuMzA2aDI0eiIvPjwvc3ZnPg==" x="27" y="25" width="42" height="42" preserveAspectRatio="xMidYMid meet"/>
 <ellipse cx="48" cy="25" rx="26" ry="16" fill="url(#rknime)" opacity=".85"/>
 <circle cx="48" cy="45" r="37" fill="none" stroke="url(#kknime)" stroke-width="1.2"/>
 <circle cx="48" cy="45" r="37.6" fill="none" stroke="#D90429" stroke-opacity=".55" stroke-width=".8"/>

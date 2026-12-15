@@ -21,7 +21,7 @@
 <circle cx="48" cy="45" r="37" fill="url(#bpandas)"/>
 <circle cx="48" cy="45" r="35.5" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
 <ellipse cx="48" cy="70" rx="24" ry="12" fill="#EF233C" opacity=".35" filter="url(#wpandas)" clip-path="url(#cpandas)"/>
-
+<image href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMTUwNDU4IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+cGFuZGFzPC90aXRsZT48cGF0aCBkPSJNMTYuOTIyIDBoMi42MjN2MTguMTA0aC0yLjYyM3ptLTQuMTI2IDEyLjk0aDIuNjIzdjIuNTdoLTIuNjIzem0wLTcuMDM3aDIuNjIzdjUuNDQ2aC0yLjYyM3ptMCAxMS4xOTdoMi42MjN2NS40NDZoLTIuNjIzek00LjQ1NiA1Ljg5NmgyLjYyMlYyNEg0LjQ1NXptNC4yMTMgMi41NTloMi42MjN2Mi41N0g4LjY3em0wIDQuMTUxaDIuNjIzdjUuNDQ3SDguNjd6bTAtMTEuMTg3aDIuNjIzdjUuNDQ2SDguNjdaIi8+PC9zdmc+" x="27" y="25" width="42" height="42" preserveAspectRatio="xMidYMid meet"/>
 <ellipse cx="48" cy="25" rx="26" ry="16" fill="url(#rpandas)" opacity=".85"/>
 <circle cx="48" cy="45" r="37" fill="none" stroke="url(#kpandas)" stroke-width="1.2"/>
 <circle cx="48" cy="45" r="37.6" fill="none" stroke="#D90429" stroke-opacity=".55" stroke-width=".8"/>
