@@ -33,17 +33,16 @@
 <!-- ═══════════════ CERTIFICAÇÕES — Explorer ═══════════════ -->
 <img src="./assets/cert-top.svg" width="100%" alt="Certificações" />
 
-<a href="https://learn.microsoft.com/pt-br/credentials/certifications/data-analyst-associate/" target="_blank"><img src="https://s3.us-west-2.amazonaws.com/content.podia.com/kzr7j5m2lmiwhoxti7xud9yqn7oc" height="110" alt="Selo Microsoft Certified: Power BI Data Analyst Associate" title="Microsoft Certified: Power BI Data Analyst Associate (PL-300)" /></a>
+<p align="left"><sub>🖱️ <i>Clique em um selo para abrir a credencial verificada no Microsoft Learn.</i></sub></p>
 
-<p align="left">
-  <b>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</b><br>
-  <img src="https://img.shields.io/badge/Certificado-PL--300-EF233C?style=plastic&logo=microsoft&logoColor=EDF2F4&labelColor=2B2D42" height="20" alt="PL-300" />
-</p>
+<!-- Cada certificação = selo + badge, os dois com o mesmo link da credencial -->
+<div align="left">
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/LucasRFA/13451D288B058586?sharingId=E89D3DCA86842F46" target="_blank"><img src="https://s3.us-west-2.amazonaws.com/content.podia.com/kzr7j5m2lmiwhoxti7xud9yqn7oc" height="110" alt="Microsoft Certified: Power BI Data Analyst Associate (PL-300) — ver credencial" title="Microsoft Certified: Power BI Data Analyst Associate (PL-300) — ver credencial" /></a>
+  <br>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/LucasRFA/13451D288B058586?sharingId=E89D3DCA86842F46" target="_blank"><img src="https://img.shields.io/badge/Certificado-PL--300-EF233C?style=plastic&logo=microsoft&logoColor=EDF2F4&labelColor=2B2D42" height="20" alt="Certificado PL-300: Microsoft Certified Power BI Data Analyst Associate — ver credencial" title="Microsoft Certified: Power BI Data Analyst Associate (PL-300) — ver credencial" /></a>
+</div>
 
 <img src="./assets/cert-bottom.svg" width="100%" alt="" />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
 <!-- ═══════════════ FERRAMENTAS — Explorer + orbs Aero ═══════════════ -->
 <!-- Orbs com width="52" height="52" → caixas iguais = colunas alinhadas -->
 <img src="./assets/tools-top.svg" width="100%" alt="Ferramentas e Aplicativos que constantemente uso" />
