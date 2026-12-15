@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="46" viewBox="0 0 340 46" role="img" aria-label="MICROSOFT &amp; POWER PLATFORM"><title>MICROSOFT &amp; POWER PLATFORM</title><defs>
+  <!-- papel: textura de ruído + sombra -->
+  <filter id="paperklmic" x="-6%" y="-10%" width="112%" height="130%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values=".33 .33 .33 0 0 .33 .33 .33 0 0 .33 .33 .33 0 0 0 0 0 0 1" result="g"/>
+    <feComponentTransfer in="g" result="s"><feFuncR type="linear" slope=".14" intercept=".86"/><feFuncG type="linear" slope=".14" intercept=".86"/><feFuncB type="linear" slope=".14" intercept=".86"/></feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="s" mode="multiply" result="t"/>
+    <feComposite in="t" in2="SourceAlpha" operator="in" result="p"/>
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset in="b" dx="1" dy="3" result="o"/>
+    <feFlood flood-color="#2B2D42" flood-opacity=".45"/><feComposite in2="o" operator="in" result="sh"/>
+    <feMerge><feMergeNode in="sh"/><feMergeNode in="p"/></feMerge>
+  </filter>
+  <filter id="shadowklmic" x="-5%" y="-10%" width="110%" height="130%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="4" result="o"/>
+    <feFlood flood-color="#000" flood-opacity=".35"/><feComposite in2="o" operator="in" result="sh"/>
+    <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <!-- vidro Aero da barra de título -->
+  <linearGradient id="glassklmic" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9AA5B8"/><stop offset=".48" stop-color="#8D99AE"/>
+    <stop offset=".52" stop-color="#5E6680"/><stop offset="1" stop-color="#2B2D42"/>
+  </linearGradient>
+  <linearGradient id="bodyklmic" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2B2D42"/><stop offset="1" stop-color="#1E1F2E"/>
+  </linearGradient>
+  <linearGradient id="redklmic" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#F7606F"/><stop offset=".5" stop-color="#EF233C"/><stop offset=".51" stop-color="#D90429"/><stop offset="1" stop-color="#B00322"/>
+  </linearGradient>
+  <linearGradient id="btnklmic" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#C9D1DC"/><stop offset=".5" stop-color="#8D99AE"/><stop offset=".51" stop-color="#6F7A90"/><stop offset="1" stop-color="#4A5068"/>
+  </linearGradient>
+  <linearGradient id="shineklmic" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="bubbleklmic" cx=".35" cy=".3" r=".7">
+    <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="#EDF2F4" stop-opacity=".35"/>
+    <stop offset=".85" stop-color="#8D99AE" stop-opacity=".25"/><stop offset="1" stop-color="#EDF2F4" stop-opacity=".8"/>
+  </radialGradient>
+  <pattern id="dotsklmic" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2B2D42" opacity=".18"/></pattern>
+  <pattern id="linesklmic" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 23.5H24" stroke="#8D99AE" stroke-width="1" opacity=".35"/></pattern>
+</defs><g transform="rotate(-1.5 160 23)"><path d="M10.0,9.0 L21.8,10.3 L31.8,6.5 L44.6,10.1 L54.2,7.8 L63.8,7.8 L75.2,9.1 L85.6,8.4 L95.1,6.2 L102.5,6.4 L114.4,6.4 L122.8,7.2 L131.3,6.9 L142.2,6.4 L153.0,10.5 L163.3,6.6 L169.2,9.4 L178.2,8.1 L186.3,8.9 L197.4,8.0 L203.9,9.3 L216.7,10.4 L223.5,6.0 L236.3,9.7 L246.3,8.3 L253.7,8.7 L262.5,9.0 L269.2,9.5 L278.4,9.3 L283.7,9.3 L294.2,5.8 L302.7,8.4 L308.1,8.0 L310.5,17.4 L310.6,27.2 L312.3,33.1 L310.0,38.8 L302.3,37.7 L296.9,37.0 L286.3,38.3 L280.6,39.1 L271.3,38.9 L262.7,35.6 L250.4,40.3 L238.3,39.2 L230.3,36.6 L220.6,38.0 L213.6,38.7 L202.7,36.6 L197.1,40.4 L185.9,35.9 L180.8,37.7 L168.9,39.1 L162.4,37.4 L155.6,38.1 L145.2,35.8 L135.0,39.6 L125.7,38.7 L118.7,37.3 L108.0,40.2 L100.2,36.4 L94.1,40.5 L87.1,39.4 L74.6,39.7 L62.5,37.7 L55.4,39.6 L42.5,37.8 L30.3,35.8 L18.0,35.9 L11.2,37.6 L11.8,38.0 L11.5,29.7 L9.6,21.1 L9.2,13.2 Z" fill="#2B2D42" filter="url(#paperklmic)"/><text x="26" y="29" font-family="'Segoe UI', 'Segoe UI Variable', Tahoma, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="1.5" fill="#EDF2F4">MICROSOFT &amp; POWER PLATFORM</text></g><g transform="translate(18,14) rotate(-40)"><path d="M-19.0,-7.0 L21.4,-7.0 L17.2,1.1 L19.0,7.0 L-17.5,7.0 L-17.0,-3.0 Z" fill="#EF233C" opacity="0.8"/><path d="M-16.0,-3.0 H16.0" stroke="#fff" stroke-opacity=".35" stroke-width="2"/></g></svg>
