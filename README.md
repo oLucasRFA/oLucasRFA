@@ -105,5 +105,18 @@
 
 <img src="./assets/tools-bottom.svg" width="100%" alt="" />
 
+<!-- ═══════════════ ATIVIDADE — cobra comendo as contribuições ═══════════════ -->
+<img src="./assets/activity-top.svg" width="100%" alt="Atividade — Contribuições" />
+
+<p align="left"><sub>🐍 <i>Minhas contribuições no GitHub, devoradas diariamente por uma cobrinha.</i></sub></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oLucasRFA/oLucasRFA/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oLucasRFA/oLucasRFA/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/oLucasRFA/oLucasRFA/output/snake-light.svg" width="100%" alt="Animação de uma cobra comendo o gráfico de contribuições de Lucas Ramalho no GitHub" />
+</picture>
+
+<img src="./assets/activity-bottom.svg" width="100%" alt="" />
+
 <!-- ═══════════════ RODAPÉ — barra de tarefas Aero ═══════════════ -->
 <img src="./assets/footer.svg" width="100%" alt="Obrigado pela visita!" />
