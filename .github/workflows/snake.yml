@@ -1,0 +1,36 @@
+# Gera a cobra comendo o gráfico de contribuições com a paleta do README
+# e publica os SVGs na branch "output" (o README aponta para lá).
+name: Gerar cobra de contribuições
+
+on:
+  schedule:
+    - cron: "0 3 * * *"     # todo dia às 00:00 de Brasília (03:00 UTC)
+  workflow_dispatch:        # botão "Run workflow" na aba Actions
+  push:
+    branches: [main]
+    paths: [".github/workflows/snake.yml"]
+
+permissions:
+  contents: write           # necessário para publicar na branch output
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Paleta: #2B2D42 Indigo · #8D99AE Lavanda · #EDF2F4 Platina · #EF233C Morango · #D90429 Vermelho
+      # color_dots = 5 cores: [0 contribuições, pouco → muito]
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#D90429&color_dots=#EDF2F4,#C9D1DC,#8D99AE,#5E6680,#2B2D42
+            dist/snake-dark.svg?color_snake=#EF233C&color_dots=#2B2D42,#4A5068,#6F7A90,#8D99AE,#EDF2F4
+
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v3
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
